@@ -21,15 +21,14 @@ Other: Network Troubleshooting, Wireless Security, Penetration Testing Fundament
 
 ## Featured Projects
 
-## Wireless Network Security Assessment
+## [Wireless Network Security Assessment](https://github.com/okerekea07/Wireless-network-security-assesment)
 
 Conducted wireless security testing in a controlled lab environment using Kali Linux, Wireshark, and Aircrack-ng. Analyzed wireless traffic, examined WPA2 authentication, and troubleshot wireless adapter configurations.
 
-## Wireless Network Discovery and Security Mapping
+## [Wireless Network Discovery and Security Mapping](https://github.com/okerekea07/wireless-network-discovery-mapping)
 
 Collected and analyzed wireless network data using WiGLE and Google Earth Pro. Organized network information using CSV and KML files and examined wireless encryption and security configurations. Displayed network Information on interactive google map.
 
-Project repositories and documentation will be linked here as they are published.
 
 ## Currently Learning/ Working On
 
