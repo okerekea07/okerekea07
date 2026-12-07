@@ -27,6 +27,8 @@ Conducted wireless security testing in a controlled lab environment using Kali L
 
 ## [Wireless Network Discovery and Security Mapping](https://github.com/okerekea07/wireless-network-discovery-mapping)
 
+**[Launch the interactive neighborhood map](https://okerekea07.github.io/wireless-network-discovery-mapping/maps/interactive-neighborhood.html)**
+
 Collected and analyzed wireless network data using WiGLE and Google Earth Pro. Organized network information using CSV and KML files and examined wireless encryption and security configurations. Displayed network Information on interactive google map.
 
 
