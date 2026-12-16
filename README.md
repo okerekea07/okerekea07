@@ -34,7 +34,7 @@ Collected and analyzed wireless network data using WiGLE and Google Earth Pro. O
 
 ## Baltimore City Crime and Socioeconomic Data Analysis (In Development)
 
-Analyzed 53,893 reported crime records from Baltimore City in 2025 alongside employment and population data. Used Python, pandas, Excel, and data visualizations to examine crime patterns by month, police district, and time of day. Currently preparing the project files for GitHub.
+Analyzed 53,893 reported crime records from Baltimore City in 2025, combining Baltimore Police Department data with BLS employment and unemployment statistics and U.S. Census population estimates. Used Python, pandas, Excel, and data visualizations to compare monthly crime patterns, police districts, time of day, and population-adjusted crime rates. Currently preparing the project files and documentation for GitHub.
 
 ## Currently Learning/ Working On
 
