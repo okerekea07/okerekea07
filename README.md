@@ -32,6 +32,10 @@ Conducted wireless security testing in a controlled lab environment using Kali L
 Collected and analyzed wireless network data using WiGLE and Google Earth Pro. Organized network information using CSV and KML files and examined wireless encryption and security configurations. Displayed network Information on interactive google map.
 
 
+## Baltimore City Crime and Socioeconomic Data Analysis (In Development)
+
+Analyzed 53,893 reported crime records from Baltimore City in 2025 alongside employment and population data. Used Python, pandas, Excel, and data visualizations to examine crime patterns by month, police district, and time of day. Currently preparing the project files for GitHub.
+
 ## Currently Learning/ Working On
 
 CompTIA Security+ (SY0-701) — In Progress
